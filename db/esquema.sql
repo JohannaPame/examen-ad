@@ -1,0 +1,8 @@
+CREATE TABLE pais (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    capital VARCHAR(100) NOT NULL,
+    continente VARCHAR(50) NOT NULL,
+    codigo VARCHAR(2) NOT NULL UNIQUE
+);
+

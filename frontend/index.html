@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de países</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestión de países</h1>
+        <p>Agencia de viajes - Aplicación distribuida</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Estado del sistema</h2>
+            <p id="estado">Verificando conexión...</p>
+            <button onclick="verificarEstado()">Actualizar estado</button>
+        </section>
+
+        <section>
+            <h2 id="tituloFormulario">Registrar país</h2>
+
+            <form id="formulario">
+
+                <input type="hidden" id="id">
+
+                <label>Nombre del país</label>
+                <input type="text" id="nombre">
+
+                <label>Capital</label>
+                <input type="text" id="capital">
+
+                <label>Continente</label>
+                <input type="text" id="continente">
+
+                <label>Código ISO</label>
+                <input type="text" id="codigo">
+
+                <button type="submit" id="guardar">Registrar</button>
+
+                <button type="button" onclick="cancelarEdicion()">
+                    Cancelar
+                </button>
+
+            </form>
+
+            <p id="mensaje"></p>
+        </section>
+
+        <section>
+            <h2>Países registrados</h2>
+
+            <button onclick="cargarPaises()">Actualizar lista</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>País</th>
+                        <th>Capital</th>
+                        <th>Continente</th>
+                        <th>Código ISO</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listaPaises"></tbody>
+
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Johanna Valdiviezo - Aplicaciones Distribuidas</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
